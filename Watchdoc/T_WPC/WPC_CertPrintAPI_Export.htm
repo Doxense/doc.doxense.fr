@@ -194,10 +194,10 @@
                                     <div class="topic-layout">
                                         <main class="topic-main">
                                             <div role="main" id="mc-main-content">
-                                                <h1 id="WPCCopierouexporterlecertificatPrintAPI" data-magellan-target="WPCCopierouexporterlecertificatPrintAPI"><a name="aanchor363"></a>
+                                                <h1 id="WPCCopierouexporterlecertificatPrintAPI" data-magellan-target="WPCCopierouexporterlecertificatPrintAPI"><a name="aanchor364"></a>
                                                     <MadCap:concept term="WPC" />WPC&#160;- Copier ou exporter le certificat Print API</h1>
                                                 <h2 id="Principe" data-magellan-target="Principe">Principe</h2>
-                                                <p>Le certificat Watchdoc Print API&#160;est requis pour utiliser Watchdoc Print Client (for Windows, for Android, for Chrome et Skyprint).</p>
+                                                <p>Le certificat Watchdoc Print API&#160;est requis pour utiliser Watchdoc Print Client ( for Android, for Chrome, for Windows, for iOS et Skyprint).</p>
                                                 <p>Ce certificat est demandé au cours des procédures d'installation de ces modules.&#160;Il est donc nécessaire de télécharger le certificat au préalable.&#160;</p>
                                                 <p>Ce certificat peut être exporté sous 2 formats distincts : </p>
                                                 <ul>
@@ -231,26 +231,33 @@
                                                 <p><span style="font-family: 'Wingdings'">è</span>Vous pouvez alors poursuivre l'installation.</p>
                                                 <h3>Copier la chaîne de caractères du certificat Print API</h3>
                                                 <p>Si le certificat est attendu sous forme d'une chaîne de caractères (en base 64, comme dans MS&#160;Intune, par exemple)&#160;:</p>
-                                                <ol start="1">
+                                                <h4 style="font-weight: bold;">Pour copier le certificat : </h4>
+                                                <ol>
                                                     <li value="1">
                                                         <p>connectez-vous à l'interface d'administration de Watchdoc&#160;;</p>
                                                     </li>
                                                     <li value="2">
-                                                        <p>depuis le <strong>Menu Principal</strong>, section <strong>Configuration</strong>, cliquez sur <strong>Configuration avancée&#160;&gt;&#160;Configurations clientes</strong>&#160;:<br /><br /><a class="MCPopupThumbnailLink MCPopupThumbnailPopup" href="WPC_PrintApi_AccessCert.png"><img class="MCPopupThumbnail img imgbord" data-mc-width="1522" data-mc-height="870" src="WPC_PrintApi_AccessCert.png" tabindex="" style="max-height: 1200px;" /></a><br /></p>
-                                                        <p>&#160;</p>
+                                                        <p>depuis le <strong>Menu Principal</strong>, section <strong>Configuration</strong>, cliquez sur <strong>Configuration avancée&#160;&gt;&#160;Configurations clientes</strong>&#160;:<br /><br /><a class="MCPopupThumbnailLink MCPopupThumbnailPopup" href="WPC_PrintApi_AccessCert.png"><img class="MCPopupThumbnail img imgbord" data-mc-width="1522" data-mc-height="870" src="WPC_PrintApi_AccessCert.png" tabindex="" style="max-height: 1200px;" /></a></p>
                                                     </li>
+                                                </ol>
+                                                <p>&#160;</p>
+                                                <ol data-mc-continue="true">
                                                     <li value="3">
-                                                        <p>dans la liste <b>Configurations clientes</b>, éditez la configuration correspondant à la Print API (<b>DEFAULT</b> par défaut dans Watchdoc)&#160;:<br /><br /><a class="MCPopupThumbnailLink MCPopupThumbnailPopup" href="WPC_PrintApi_EditDefaultConfigCliente.png"><img class="MCPopupThumbnail img" data-mc-width="1055" data-mc-height="207" src="WPC_PrintApi_EditDefaultConfigCliente.png" tabindex="" style="mc-thumbnail-max-height: 1000px;mc-thumbnail-max-width: auto;mc-thumbnail: popup;width: 500px;height: auto;max-height: 1000px;" /></a></p>
-                                                        <p>&#160;</p>
+                                                        <p>dans la liste <b>Configurations clientes</b>, éditez la configuration correspondant à la Print API de votre application iOS (<b>DEFAULT</b> par défaut dans Watchdoc, à ne pas supprimer)&#160;:<br /><br /><a class="MCPopupThumbnailLink MCPopupThumbnailPopup" href="WPC_PrintApi_EditDefaultConfigCliente.png"><img class="MCPopupThumbnail img imgbord" data-mc-width="1055" data-mc-height="207" src="WPC_PrintApi_EditDefaultConfigCliente.png" tabindex="" style="width: 500px;height: auto;max-height: 1200px;" /></a></p>
                                                     </li>
+                                                </ol>
+                                                <p>&#160;</p>
+                                                <ol data-mc-continue="true">
                                                     <li value="4">
-                                                        <p>dans la configuration <b>Client Windows</b>, section <strong>Installation</strong>, copiez le <b>Certificat Print API</b>&#160;: <br /><br /><a class="MCPopupThumbnailLink MCPopupThumbnailPopup" href="WPC_PrintApi_CopierCert.png"><img class="MCPopupThumbnail img" data-mc-width="1111" data-mc-height="161" src="WPC_PrintApi_CopierCert.png" tabindex="" style="mc-thumbnail-max-height: 1000px;mc-thumbnail-max-width: auto;mc-thumbnail: popup;height: auto;width: 500px;max-height: 1000px;" /></a></p>
-                                                        <p>
-                                                            <br />
-                                                        </p>
+                                                        <p>dans la configuration <b>Client Windows</b>, section <strong>Installation</strong>, copiez le <b>Certificat Print API</b>&#160;: <br /><br /><a class="MCPopupThumbnailLink MCPopupThumbnailPopup" href="WPC_PrintApi_CopierCert.png"><img class="MCPopupThumbnail img imgbord" data-mc-width="1111" data-mc-height="161" src="WPC_PrintApi_CopierCert.png" tabindex="" style="height: auto;width: 500px;max-height: 1200px;" /></a></p>
                                                     </li>
+                                                </ol>
+                                                <p>
+                                                    <br />
+                                                </p>
+                                                <ol data-mc-continue="true">
                                                     <li value="5">
-                                                        <p>copiez cette chaîne de caractères dans un éditeur de texte et enregistrez-le dans votre espace de travail pour en disposer au moment adéquat.</p>
+                                                        <p>copiez cette chaîne de caractères dans un éditeur de texte et enregistrez-le dans votre espace de travail pour en disposer au moment adéquat ou gardez cette interface accessible lorsque vous configurez l'application dans un environnement client (poste de travail ou EMM, par exemple).</p>
                                                     </li>
                                                 </ol>
                                                 <p>&#160;</p>

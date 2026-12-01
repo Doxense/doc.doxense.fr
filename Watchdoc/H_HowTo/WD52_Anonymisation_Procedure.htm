@@ -4,7 +4,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <meta charset="utf-8" />
         <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-        <meta name="description" content="Présentation de l'outil GDPRComplier conçu pour anonymiser les travaux des utilisateurs de Watchdoc afin de répondre à la règle du RGPD stipulant que tout utilisateur d'une application informatique dispose d'un &quot;droit à l'effacement&quot; (ou &quot;droit à l'oubli&quot;). Procédure permettant d'utiliser l'outil afin d'anonymiser les travaux d'un utilisateur ou de plusieurs utilisateurs, en masse." /><title>Watchdoc - Anonymisation des travaux d'impression avec WatchdocGDPRComplier</title>
+        <meta name="description" content="Présentation de l'outil GDPRComplier conçu pour anonymiser les travaux des utilisateurs de Watchdoc afin de répondre à la règle du RGPD stipulant que tout utilisateur d'une application informatique dispose d'un &quot;droit à l'effacement&quot; (ou &quot;droit à l'oubli&quot;). Procédure permettant d'utiliser l'outil afin d'anonymiser les travaux d'un utilisateur ou de plusieurs utilisateurs, en masse." /><title>Watchdoc - Anonymiser les travaux d'impression avec WatchdocGDPRComplier</title>
         <!-- Google Tag Manager -->
         <!-- End Google Tag Manager -->
         <!-- Tableau triable
@@ -202,7 +202,7 @@
                                     <div class="topic-layout">
                                         <main class="topic-main">
                                             <div role="main" id="mc-main-content">
-                                                <h1 id="WatchdocAnonymisationdestravauxdimpressionavecWatchdocGDPRComplier" data-magellan-target="WatchdocAnonymisationdestravauxdimpressionavecWatchdocGDPRComplier">Watchdoc - Anonymisation des travaux d'impression avec WatchdocGDPRComplier</h1>
+                                                <h1 id="WatchdocAnonymiserlestravauxdimpressionavecWatchdocGDPRComplier" data-magellan-target="WatchdocAnonymiserlestravauxdimpressionavecWatchdocGDPRComplier">Watchdoc - Anonymiser les travaux d'impression avec WatchdocGDPRComplier</h1>
                                                 <h2 id="Principe" data-magellan-target="Principe">Principe</h2>
                                                 <p>Le <a href="#" class="MCTextPopup MCTextPopupHotSpot MCTextPopup_Open glossaryTerm MCTextPopupHotSpot_" glossTerm="Glossary.Term55">RGPD<img class="MCHelpControl_Image_Icon" src="../Skins/Default/Stylesheets/Images/transparent.gif" height="11" width="16" alt="Fermé" data-mc-alt2="Ouvrir" /><span class="MCTextPopupBody popupBody"><span class="MCTextPopupArrow"> </span>Watchdoc for Reporting Services (WRS) (module optionnel de Watchdoc) est un jeu de requêtes permettant la génération d'un rapport global relatif à l'activité d'impression contrôlée par Watchdoc.</span></a> de l'Union Européenne stipule, dans son article 17, que tout utilisateur d'une application informatique dispose du "droit à l'effacement" ("droit à l'oubli") :</p>
                                                 <blockquote>
@@ -219,6 +219,9 @@
                                                 </p>
                                                 <p>&#160;</p>
                                                 <p style="text-align: justify;">Depuis la version 5.3.0.3295, cette opération d'anonymisation peut être réalisée en masse à l'aide de lignes de commandes exploitant un fichier texte dans lequel figurent les utilisateurs concernés par l'opération.&#160;</p>
+                                                <h2 id="Prérequis" data-magellan-target="Prérequis">Prérequis</h2>
+                                                <p>Le chiffrement AES activé sur Watchdoc, n'est pas compatible avec l'utilisation de RGPDComplier.</p>
+                                                <p>Si vous souhaitez anonymiser des données alors que le chiffrement AES&#160;est activé, il convient de désactiver l'obfuscation des mots de passe avec AES&#160;avant l'opération d'anonymisation, puis de la réactiverla une fois l'opération terminée (Menu principal &gt;&#160;section Configuration &gt; Configuration avancée &gt;&#160;Configuration système &gt;&#160;section Sécurité &gt; paramètre Obfuscation : Activer l'obfuscation des mots de passe...).</p>
                                                 <h2 id="Procédureunitaire" data-magellan-target="Procédureunitaire">Procédure unitaire</h2>
                                                 <h3 id="AccéderàloutilWatchdocGDPRComplier" data-magellan-target="AccéderàloutilWatchdocGDPRComplier">Accéder à l'outil WatchdocGDPRComplier</h3>
                                                 <p>Pour accéder à WatchdocGDPRComplier :</p>
@@ -319,9 +322,11 @@
                                         <aside class="topic-menu"><b>Dans cette page :</b>
                                             <br />
                                             <ul data-magellan="" data-animation-duration="250" data-active-class="selected" data-scroll-container=".body-container" data-scroll-container-on="only screen and (min-width: 1280px)" class="nocontent menu _Skins_MenuProxy mc-component">
-                                                <li class="tree-node"><a href="#WatchdocAnonymisationdestravauxdimpressionavecWatchdocGDPRComplier">Watchdoc - Anonymisation des travaux d'impression avec WatchdocGDPRComplier</a>
+                                                <li class="tree-node"><a href="#WatchdocAnonymiserlestravauxdimpressionavecWatchdocGDPRComplier">Watchdoc - Anonymiser les travaux d'impression avec WatchdocGDPRComplier</a>
                                                     <ul>
                                                         <li class="tree-node"><a href="#Principe">Principe</a>
+                                                        </li>
+                                                        <li class="tree-node"><a href="#Pr%C3%A9requis">Prérequis</a>
                                                         </li>
                                                         <li class="tree-node"><a href="#Proc%C3%A9dureunitaire">Procédure unitaire</a>
                                                             <ul>

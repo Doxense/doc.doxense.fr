@@ -202,7 +202,7 @@
                                     <div class="topic-layout">
                                         <main class="topic-main">
                                             <div role="main" id="mc-main-content">
-                                                <h1 style="text-align: justify;" id="WESHewlettPackardDépannerleWES" data-magellan-target="WESHewlettPackardDépannerleWES"><a name="aanchor291"></a>
+                                                <h1 style="text-align: justify;" id="WESHewlettPackardDépannerleWES" data-magellan-target="WESHewlettPackardDépannerleWES"><a name="aanchor292"></a>
                                                     <MadCap:concept term="WES;ADE" />
                                                     <MadCap:conditionalText data-mc-conditions="General.Online">WES&#160;Hewlett Packard - </MadCap:conditionalText>Dépanner le WES</h1>
                                                 <h2 style="text-align: justify;" id="Règlesgénéralespourledépannage" data-magellan-target="Règlesgénéralespourledépannage">Règles générales pour le dépannage</h2>
@@ -386,6 +386,19 @@
                                                         <p style="text-align: left;">puis de relancer l'impression pour vérifier que l'opération a résolu le problème.</p>
                                                     </li>
                                                 </ol>
+                                                <hr width="100%" size="0" align="center" />
+                                                <h2 id="AprèsinstallationduWESunmessagederreursaffichesurlécrandupériphériqueErreurdapplicationOXPdCertificatSSLouempreinteSSHmd5nonreconnuoct2026" data-magellan-target="AprèsinstallationduWESunmessagederreursaffichesurlécrandupériphériqueErreurdapplicationOXPdCertificatSSLouempreinteSSHmd5nonreconnuoct2026">Après installation du WES, un message d'erreur s'affiche sur l'écran du périphérique : <a name="Erreur_d'application_OXPd" id="Erreur_d'application_OXPd"></a>"Erreur d'application OXPd - Certificat SSL ou empreinte SSH md5 non reconnu"- oct. 2026</h2>
+                                                <p><strong>Contexte</strong>
+                                                </p>
+                                                <p>En tant qu'administrateur, j'installe Watchdoc 6.1.1.5696 et le WES&#160;sur les périphériques HP de mon domaine (HP Color LaserJetMFP&#160;E78625, firmware 5.9.0.2) avec un pilote en version 7.7.0. Dans l'interface d'administration, le rapport d'installation ne signale aucune difficulté.</p>
+                                                <p>Mais lorsque que je teste le WES, un message d'erreur s'affiche : "Erreur d'application OXPd. Certificat SSL ou empreinte SSH md5 non reconnu : 45.00.3C Erreur Certificat SSL&#160;ou empreinte SSH md5 non reconnu pdt la communication avec [adresse url du périphérique d'impression].</p>
+                                                <p>&#160;</p>
+                                                <p style="font-weight: bold;">Cause</p>
+                                                <p>Le problème provient visiblement du certificat qui ne contient pas l'adresse IP&#160;du serveur cible.&#160;</p>
+                                                <p>&#160;</p>
+                                                <p><b>Résolution</b>
+                                                </p>
+                                                <p>Il convient de regénérer un certificat CA&#160;contenant l'IP&#160;du serveur cible et défini comme certificat par défaut dans Watchdoc (DefaultSecure) puis de réinstaller le WES&#160;avant de recommencer un test d'authentification et d'impression sur le WES.</p>
                                                 <hr width="100%" size="0" align="center" />
                                                 <h2 id="ImpossibilitédinstallerleWESsurdespériphériqueséquipésdufirmwareHP5923" data-magellan-target="ImpossibilitédinstallerleWESsurdespériphériqueséquipésdufirmwareHP5923">Impossibilité d'installer le WES&#160;sur des périphériques équipés du firmware HP 5.9.2.3</h2>
                                                 <p style="font-weight: bold;font-size: 14pt;color: #696969;">Juin 2026</p>
@@ -630,6 +643,8 @@
                                                         <li class="tree-node"><a href="#Erreurdecomptabilisationdesimpressionsredress%C3%A9eslespagesnoirblancsontredress%C3%A9esmaispaslespagesencouleurjuillet2026">Erreur de comptabilisation des impressions redressées : les pages noir &amp; blanc sont redressées, mais pas les pages en couleur - juillet 2026.</a>
                                                         </li>
                                                         <li class="tree-node"><a href="#LeWESnetrouvepluslafiledesortieMessagederreurImpossiblederetrouverlafiledesortiesept2026">Le WES&#160;ne trouve plus la file de sortie - Message d'erreur "Impossible de retrouver la file de sortie" - sept.&#160;2026</a>
+                                                        </li>
+                                                        <li class="tree-node"><a href="#Apr%C3%A8sinstallationduWESunmessagederreursaffichesurl%C3%A9crandup%C3%A9riph%C3%A9riqueErreurdapplicationOXPdCertificatSSLouempreinteSSHmd5nonreconnuoct2026">Après installation du WES, un message d'erreur s'affiche sur l'écran du périphérique : "Erreur d'application OXPd - Certificat SSL ou empreinte SSH md5 non reconnu"- oct. 2026</a>
                                                         </li>
                                                         <li class="tree-node"><a href="#Impossibilit%C3%A9dinstallerleWESsurdesp%C3%A9riph%C3%A9riques%C3%A9quip%C3%A9sdufirmwareHP5923">Impossibilité d'installer le WES&#160;sur des périphériques équipés du firmware HP 5.9.2.3</a>
                                                         </li>
