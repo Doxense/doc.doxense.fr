@@ -1,0 +1,1 @@
+define({"745":{y:1,u:"../MicroContent/W_WES/Concepts_WES/new-phrase.htm#wes",l:3,t:"WES",m:40},"746":{y:1,u:"../MicroContent/W_WES/Concepts_WES/new-phrase.htm#c-est-quoi-un-wes",l:19,t:"WES",m:40},});
