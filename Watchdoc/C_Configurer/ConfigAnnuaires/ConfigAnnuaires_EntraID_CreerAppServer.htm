@@ -203,7 +203,7 @@
                                             <div role="main" id="mc-main-content">
                                                 <h1 id="WatchdocAnnuairesMicrosoftEntraIDInscrirelesapplicationsWatchdocdansMicrosoftEntraID" data-magellan-target="WatchdocAnnuairesMicrosoftEntraIDInscrirelesapplicationsWatchdocdansMicrosoftEntraID"><a name="aanchor209"></a>
                                                     <MadCap:concept term="CFG;WD" />Watchdoc - Annuaires -  Microsoft Entra ID - Inscrire les applications Watchdoc dans Microsoft Entra ID</h1>
-                                                <p style="font-style: italic;">* Cliquez sur les images pour les agrandir</p>
+                                                <p style="font-style: italic;">* Cliquez sur les images pour les agrandir</p><a href="WPC_Inscript_MSEntra_light.mp4" target="_blank"><img src="../Images/video-thumbnail.jpg" alt="Voir la démonstration" /></a>
                                                 <h2 id="Inscrirelapplication" data-magellan-target="Inscrirelapplication">Inscrire l'application</h2>
                                                 <p>Pour inscrire l'application Watchdoc Server dans Entra ID :</p>
                                                 <ol>
@@ -309,40 +309,22 @@
                                                 <p>Une fois les consentements accordés, il est nécessaire de configurer des authentifications : </p>
                                                 <ol>
                                                     <li value="1">
-                                                        <p>pour le client Windows </p>
+                                                        <p>pour Watchdoc&#160;;</p>
                                                     </li>
                                                     <li value="2">
-                                                        <p>pour Watchdoc</p>
+                                                        <p>pour WSC&#160;;</p>
                                                     </li>
                                                     <li value="3">
-                                                        <p>pour WSC</p>
+                                                        <p>pour le client Windows 'si vous l'utilisez)&#160;;</p>
                                                     </li>
                                                     <li value="4">
-                                                        <p>pour l'application WPC&#160;for Android (si vous l'utilisez) ; </p>
+                                                        <p>pour l'application WPC&#160;for Android (si vous l'utilisez)&#160;;</p>
                                                     </li>
                                                     <li value="5">
                                                         <p>pour l'application WPC&#160;for iOS (si vous l'utilisez).</p>
                                                     </li>
                                                 </ol>
                                                 <p>&#160;</p>
-                                                <h3 id="ClientWindows" data-magellan-target="ClientWindows">Client Windows</h3>
-                                                <ol>
-                                                    <li value="1">
-                                                        <p>dans l'interface de gestion de l'application autorisée, dans le menu de gauche, cliquez sur <strong>Authentication</strong>(authentification) :</p>
-                                                    </li>
-                                                    <li value="2">
-                                                        <p>dans l'interface <strong>Authentification &gt;&#160;Configurations d'URI de redirection</strong>, cliquez sur <strong>Ajouter un URI&#160;de redirection</strong> ;</p>
-                                                    </li>
-                                                    <li value="3">
-                                                        <p>sélectionnez <strong>Applications de bureau et mobiles</strong>:</p>
-                                                    </li>
-                                                    <li value="4">
-                                                        <p>dans l'interface<strong> URI de redirection</strong>, cochez la case <code style="font-weight: bold;">https://login.microsoftonline.com/common/oauth2/nativeclient</code></p>
-                                                    </li>
-                                                    <li value="5">
-                                                        <p>cliquez sur <strong>Configurer</strong> :<br /><br /><a class="MCPopupThumbnailLink MCPopupThumbnailPopup" href="../../Z_Resources/Images/02_Captures/Config_Annuaires_Azure_AuthentAppMobile.png"><img class="MCPopupThumbnail img imgbord" data-mc-width="1993" data-mc-height="1248" src="../../Z_Resources/Images/02_Captures/Config_Annuaires_Azure_AuthentAppMobile.png" tabindex="" style="height: auto;width: 700px;max-height: 1200px;" /></a></p>
-                                                    </li>
-                                                </ol>
                                                 <h3 id="Watchdoc" data-magellan-target="Watchdoc">Watchdoc </h3>
                                                 <ol>
                                                     <li value="1">
@@ -365,12 +347,6 @@
                                                         </p>
                                                     </li>
                                                 </ol>
-                                                <p>&#160;</p>
-                                                <ol data-mc-continue="true">
-                                                    <li value="5">
-                                                        <p> L'URI&#160;s'affiche dans la section <strong>Web / URI&#160;de redirection</strong>. </p>
-                                                    </li>
-                                                </ol>
                                                 <h3 id="WSCWatchdocSupervisionConsole" data-magellan-target="WSCWatchdocSupervisionConsole">WSC (Watchdoc Supervision Console)</h3>
                                                 <ol>
                                                     <li value="1">
@@ -386,15 +362,36 @@
                                                         <p>Cliquez sur <strong>Enregistrer </strong>:<br /><br /><img src="../../T_WPC/Windows/WPCW_Config_Entra_AuthentWeb.png" /><br /><br /></p>
                                                     </li>
                                                 </ol>
+                                                <h3 id="ClientWindows" data-magellan-target="ClientWindows">Client Windows</h3>
+                                                <ol>
+                                                    <li value="1">
+                                                        <p>dans l'interface <strong>Authentification &gt;&#160;Configurations d'URI de redirection</strong>, cliquez sur <strong>Ajouter un URI&#160;de redirection</strong> ;</p>
+                                                    </li>
+                                                    <li value="2">
+                                                        <p>sélectionnez <strong>Applications de bureau et mobiles</strong>:</p>
+                                                    </li>
+                                                    <li value="3">
+                                                        <p>dans l'interface<strong> URI de redirection</strong>, cochez la case <code style="font-weight: bold;">https://login.microsoftonline.com/common/oauth2/nativeclient</code></p>
+                                                    </li>
+                                                    <li value="4">
+                                                        <p>cliquez sur <strong>Configurer</strong> :<br /><br /><a class="MCPopupThumbnailLink MCPopupThumbnailPopup" href="../../Z_Resources/Images/02_Captures/Config_Annuaires_Azure_AuthentAppMobile.png"><img class="MCPopupThumbnail img imgbord" data-mc-width="1993" data-mc-height="1248" src="../../Z_Resources/Images/02_Captures/Config_Annuaires_Azure_AuthentAppMobile.png" tabindex="" style="height: auto;width: 700px;max-height: 1200px;" /></a></p>
+                                                    </li>
+                                                </ol>
                                                 <h3 id="ApplicationWPCforAndroid" data-magellan-target="ApplicationWPCforAndroid">Application WPC&#160;for Android</h3>
                                                 <ol>
                                                     <li value="1">
-                                                        <p>Pour définir les Authentification de WPC&#160;for Android, depuis l'interface Authentication (Preview),  cliquez sur <strong>Ajouter un URI de redirection</strong>; </p>
+                                                        <li>
+                                                            <li>
+                                                                <p>dans l'interface <strong>Authentification &gt;&#160;Configurations d'URI de redirection</strong>, cliquez sur <strong>Ajouter un URI&#160;de redirection</strong> ;</p>
+                                                            </li>
+                                                        </li>
+                                                        <li>
+                                                            <li>
+                                                                <p>sélectionnez <strong>Applications de bureau et mobiles</strong>:</p>
+                                                            </li>
+                                                        </li>
                                                     </li>
                                                     <li value="2">
-                                                        <p>cliquez ensuite sur <b>Application de bureau et mobiles</b>&#160;; </p>
-                                                    </li>
-                                                    <li value="3">
                                                         <p>saisissez l'uri suivant dans le champ&#160;: </p>
                                                     </li>
                                                 </ol>
@@ -403,7 +400,7 @@
                                                     </div>
                                                 </div>
                                                 <ol data-mc-continue="true">
-                                                    <li value="4">
+                                                    <li value="3">
                                                         <p>Cliquez sur <strong>Configuer</strong>&#160;:<br /><br /><a class="MCPopupThumbnailLink MCPopupThumbnailPopup" href="../../T_WPC/Windows/WPCW_Config_Entra_AuthentApp.png"><img class="MCPopupThumbnail img imgbord" data-mc-width="2400" data-mc-height="1274" src="../../T_WPC/Windows/WPCW_Config_Entra_AuthentApp.png" tabindex="" style="max-height: 1200px;" /></a><br /></p>
                                                     </li>
                                                 </ol>
@@ -413,23 +410,16 @@
                                                         <p>Pour définir les Authentification de WPC&#160;for iOS, depuis l'interface Authentication (Preview),  cliquez sur <strong>Ajouter un URI de redirection</strong>; </p>
                                                     </li>
                                                     <li value="2">
-                                                        <p>cliquez ensuite sur iOS/macOS&#160;; </p>
+                                                        <p>cliquez ensuite sur <b>iOS/macOS</b>&#160;; </p>
                                                     </li>
                                                     <li value="3">
-                                                        <p>dans le champ <b>ID d'offre groupée</b>, saisissez l'ID&#160;suivant (Entra construit l'uri automatiquement à partir de l'id)&#160;: <br /></p>
-                                                    </li>
-                                                    <li value="4">
+                                                        <p>dans le champ <b>ID d'offre groupée</b>, saisissez l'ID&#160;suivant (Entra construit l'uri automatiquement à partir de l'id)&#160;: </p>
                                                         <div class="codeSnippet"><a class="codeSnippetCopyButton" role="button" href="javascript:void(0);">Copier</a>
                                                             <div class="codeSnippetBody" data-mc-continue="False" data-mc-line-number-start="1" data-mc-use-line-numbers="False"><pre><code>com.doxense.watchdoc.public://auth</code></pre>
                                                             </div>
                                                         </div>
                                                     </li>
-                                                    <li value="5">
-                                                        <p>
-                                                            <br />
-                                                        </p>
-                                                    </li>
-                                                    <li value="6">
+                                                    <li value="4">
                                                         <p>cliquez sur <strong>Configuer</strong>&#160;:<br /><br /><a class="MCPopupThumbnailLink MCPopupThumbnailPopup" href="../../T_WPC/Windows/WPCW_Config_Entra_AuthentiOS.png"><img class="MCPopupThumbnail img imgbord" data-mc-width="2375" data-mc-height="1274" src="../../T_WPC/Windows/WPCW_Config_Entra_AuthentiOS.png" tabindex="" style="max-height: 1200px;" /></a></p>
                                                     </li>
                                                 </ol>
@@ -459,7 +449,7 @@
                                                     </li>
                                                 </ol>
                                                 <p>&#160;</p>
-                                                <p><span style="font-family: 'Wingdings'">è</span> Après validation, la valeur du secret est affichée :  <b>veillez à copier la valeur du secret</b> car elle ne vous est présentée qu'une seule fois :<br /><br /></p>
+                                                <p><span style="font-family: 'Wingdings'">è</span> Après validation, la valeur du secret est affichée :  <b>veillez à la copier</b> car elle ne vous est présentée qu'une seule fois.&#160;Cette valeur est nécessaire à la configuration de  l'annuaire Entra ID dans Watchdoc&#160;:<br /><br /></p>
                                                 <p><a class="MCPopupThumbnailLink MCPopupThumbnailPopup" href="../../Z_Resources/Images/02_Captures/Config_Annuaires_Azure_Secret.png"><img class="MCPopupThumbnail img imgbord" data-mc-width="1997" data-mc-height="728" src="../../Z_Resources/Images/02_Captures/Config_Annuaires_Azure_Secret.png" tabindex="" style="height: auto;width: 700px;max-height: 1200px;" /></a>
                                                 </p>
                                                 <h2 id="Consulterlesinformationsdapplications" data-magellan-target="Consulterlesinformationsdapplications">Consulter les informations d'applications</h2>
@@ -472,7 +462,7 @@
                                                         <p><strong>ID&#160;de l'annuaire (locataire) </strong>: Tenant ID: </p>
                                                     </li>
                                                 </ul>
-                                                <p>Vous pouvez copier ces valeurs nécessaires à la suite de la procédure de configuration (cf.&#160;<a href="ConfigAnnuaires_EntraID_Procedure.htm" target="_blank">Configurer un annuaire Entra ID dans Watchdoc</a>).<br /><br /><a class="MCPopupThumbnailLink MCPopupThumbnailPopup" href="../../Z_Resources/Images/02_Captures/Config_Annuaires_Azure_ConsultID.png"><img class="MCPopupThumbnail img imgbord" data-mc-width="1992" data-mc-height="729" src="../../Z_Resources/Images/02_Captures/Config_Annuaires_Azure_ConsultID.png" tabindex="" style="height: auto;width: 700px;max-height: 1200px;" /></a><br /><br /></p>
+                                                <p>Copiez ces valeurs nécessaires à la suite de la procédure de configuration (cf.&#160;<a href="ConfigAnnuaires_EntraID_Procedure.htm" target="_blank">Configurer un annuaire Entra ID dans Watchdoc</a>).<br />N.B.&#160;: si vous avez perdu la valeur du Secret, cliquez sur Certificats &amp; secrets, puis cliquez sur Nouveau secret client.&#160;<br /><br /><a class="MCPopupThumbnailLink MCPopupThumbnailPopup" href="../../Z_Resources/Images/02_Captures/Config_Annuaires_Azure_ConsultID.png"><img class="MCPopupThumbnail img imgbord" data-mc-width="1992" data-mc-height="729" src="../../Z_Resources/Images/02_Captures/Config_Annuaires_Azure_ConsultID.png" tabindex="" style="height: auto;width: 700px;max-height: 1200px;" /></a><br /><br /></p>
                                                 <p>&#160;</p>
                                                 <p><span style="font-family: 'Wingdings'">è</span> Une fois l'application Watchdoc inscrite dans Entra, <a href="ConfigAnnuaires_EntraID_Procedure.htm" target="_blank" title="Lien vers l'article de procédure" alt="Lien vers l'article de procédure">configurez l'annuaire Entra dans Watchdoc</a>.&#160;</p>
                                             </div>
@@ -490,11 +480,11 @@
                                                         </li>
                                                         <li class="tree-node"><a href="#Configurerlesauthentifications">Configurer les authentifications</a>
                                                             <ul>
-                                                                <li class="tree-node"><a href="#ClientWindows">Client Windows</a>
-                                                                </li>
                                                                 <li class="tree-node"><a href="#Watchdoc">Watchdoc </a>
                                                                 </li>
                                                                 <li class="tree-node"><a href="#WSCWatchdocSupervisionConsole">WSC (Watchdoc Supervision Console)</a>
+                                                                </li>
+                                                                <li class="tree-node"><a href="#ClientWindows">Client Windows</a>
                                                                 </li>
                                                                 <li class="tree-node"><a href="#ApplicationWPCforAndroid">Application WPC&#160;for Android</a>
                                                                 </li>
