@@ -3,6 +3,11 @@
 let blockNews = document.querySelector('.doc_news--ul');
 let arrayContent = [
 {
+	date: "17 décembre 2026",
+	link: "/Watchdoc/A_Getting_Started/Release_611.htm",
+	content: "nouvelles versions de Watchdoc, Console de Supervision 6.1.0.5830, Watchdoc Print Client for Windows 7.0.6304 et Skyprint 7.0.6304"
+},
+{
 	date: "16 décembre 2026",
 	link: "/Watchdoc/A_Getting_Started/Release_620.htm",
 	content: "nouvelles versions de Watchdoc, Console de Supervision 6.2.0.5829, Watchdoc Print Client for Windows 7.0.6304 et Skyprint 7.0.6304"
